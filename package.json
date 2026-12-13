@@ -1,0 +1,22 @@
+{
+  "name": "dsh-skin-onyx-gold",
+  "version": "0.1.0",
+  "description": "黑金·鲸鱼娘：DSH 暗色皮肤（近黑表面 + 暖白文字 + 金色强调），对话区右下角带淡写实鲸鱼娘水印。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./assets/*": "./assets/*"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "assets", "README.md", "LICENSE"],
+  "license": "MIT",
+  "author": "yanling983",
+  "keywords": ["dsh", "dsh-plugin", "skin", "theme", "dark", "gold", "whale"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "inject": [] },
+    "engines": { "dsh": ">=0.2.2" }
+  }
+}
